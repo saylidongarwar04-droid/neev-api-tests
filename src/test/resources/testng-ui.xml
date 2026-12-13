@@ -1,0 +1,6 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="NeevCloud Console UI Suite" verbose="1">
+  <test name="Login"><classes><class name="com.neev.ui.tests.LoginUiTests"/></classes></test>
+  <test name="API Keys"><classes><class name="com.neev.ui.tests.ApiKeysUiTests"/></classes></test>
+  <test name="Playground"><classes><class name="com.neev.ui.tests.PlaygroundUiTests"/></classes></test>
+</suite>
